@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Website Baca Manhwa</title>
+    <style>
+        body {
+            background-color:white;
+            color: #333;
+            font-family: sans-serif;
+            padding: 40px;
+            text-align: center;
+        }
+
+        /* Kotak Card Manhwa */
+        .manhwa-card {
+            background-color: #1e1e1e;
+            width: 200px;
+            border-radius: 8px;
+            overflow: hidden;
+            display: inline-block;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+            transition: transform 0.2s;
+        }
+
+        .manhwa-card:hover {
+            transform: scale(1.05); /* Sedikit membesar saat kursor diarahkan */
+        }
+
+        /* Gambar Cover */
+        .manhwa-card img {
+            width: 100%;
+            height: 280px;
+            object-fit: cover;
+            display: block;
+        }
+
+        /* Judul Manhwa */
+        .manhwa-card h3 {
+            padding: 15px;
+            margin: 0;
+            font-size: 16px;
+        }
+
+        /* Membuat seluruh card bisa diklik */
+        .manhwa-card a {
+            color: white;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Daftar Manhwa</h1>
+    <br>
+
+    <!-- Card Manhwa cover dan menyambung ke halaman baca -->
+    <div class="manhwa-card">
+        <a href="baca.html">
+            <img src="gambar page/cover.png" alt="Cover Lookism">
+            <h3>Lookism - chapter 01</h3>
+        </a>
+    </div>
+
+</body>
+</html>
